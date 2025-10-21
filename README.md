@@ -1,0 +1,1 @@
+works well - put a copy in your gw2/bin folder and your arcdps folder. Nexus put it in your addon folder as well. Disable "Appearance" by suppressing floating txt in arcDPS. This belongs to https://github.com/Artenuvielle/GW2-SCT/releases but she does not respond anymore. DO NOT use hotfix #3
